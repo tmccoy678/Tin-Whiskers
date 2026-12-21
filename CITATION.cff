@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or research body, cite it using the metadata below."
+title: "Tin Whiskers, Dendrites, and AI/SI: Adaptive conductive topology research"
+type: software
+authors:
+  - family-names: "Westfall-McCoy"
+    given-names: "Taylor"
+repository-code: "https://github.com/tmccoy678/Tin-Whiskers"
+license: "Apache-2.0"
+version: "0.1.0"
+date-released: "2026-12-21"
+abstract: >-
+  A reproducible computational research body for field-guided conductive
+  growth, matched controls, current-driven remodeling, falsifiers, and reviewed
+  adaptive, wave-history, repair, and volumetric extensions.
