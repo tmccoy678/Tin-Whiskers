@@ -7,7 +7,7 @@ authors:
     given-names: "Taylor"
 repository-code: "https://github.com/tmccoy678/Tin-Whiskers"
 license: "Apache-2.0"
-version: "0.1.0"
+version: "0.1.1"
 date-released: "2026-12-21"
 abstract: >-
   A reproducible computational research body for field-guided conductive

@@ -8,6 +8,10 @@ simulation/reduced-rust/target/
 experiments/**/target/
 experiments/**/output/
 experiments/**/runtime/
+!experiments/volumetric-physics/output/
+!experiments/volumetric-physics/output/final-volume.vtk
+!experiments/volumetric-physics/output/metrics.tsv
+!experiments/volumetric-physics/output/summary.json
 lab/candidates/visual-presentation/generated/states/
 lab/candidates/visual-presentation/generated/decoded/
 lab/candidates/visual-presentation/generated/*.mov
